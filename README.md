@@ -1,4 +1,4 @@
-# Hi, I'm Ian 👋
+# Hi, I'm Ian
 
 Former junior hockey player, U.S. Army combat medic, and UT Austin graduate, now building a career in **hockey analytics and the business of the game**.
 
@@ -6,7 +6,7 @@ In 2024 I cycled from Austin to Anchorage with Texas 4000. Somewhere between bik
 
 I'm preparing for a Master's in Data Science and diving headfirst into the analytics of the game. From eye-tests to t-tests, and everything in between.
 
-## 🏒 Featured Work
+## Featured Work
 
 | Project | What it asks |
 |---|---|
@@ -17,7 +17,7 @@ I'm preparing for a Master's in Data Science and diving headfirst into the analy
 
 **Tools:** R (tidyverse, ggplot2) · Python · statistical modeling · data visualization
 
-## 📍 The Road Here
+## The Road Here
 
 - **2025:** BA with honors, UT Austin (Health & Society, French minor). 98-page thesis on youth sports and mental resilience. Took Sports Analytics with Kirk Goldsberry and the Business of Sports Media.
 - **2024:** Texas 4000: 70 days on a bike, Austin to Anchorage, raising $5,000+ for cancer research.
@@ -27,7 +27,7 @@ I'm preparing for a Master's in Data Science and diving headfirst into the analy
 - **2011:** First summer at Minnesota Hockey Camps, first as a camper, later as a counselor.
 - **2007:** Put on skates for the first time at a public skate in Houston.
 
-## 📫 Let's Talk Hockey
+## Let's Talk Hockey
 
 [Website](https://iandenning.me) · [LinkedIn](https://www.linkedin.com/in/iandenning/) · [ian.denning@utexas.edu](mailto:ian.denning@utexas.edu)
 
