@@ -12,8 +12,8 @@ I'm preparing for a Master's in Data Science and diving headfirst into the analy
 |---|---|
 | **[NHL Salary Projection](https://github.com/IanDenning/nhl-salary-projection)** | What does the NHL market actually pay for, and what does it miss? A three-layer model: cap hit regression, percentile player cards across 100+ metrics, and Euclidean distance comparables. Shared with CAA Hockey. |
 | **[NHL Sophomore Slump](https://github.com/IanDenning/nhl-sophomore-slump)** | Do Calder Trophy candidates really slump in year two? Paired t-tests on 20 seasons: skaters don't, goalies do. |
-| **[MLB First Pitch & wOBA](https://github.com/IanDenning/mlb-woba-first-pitch)** | Should hitters take the first pitch? Swinging doesn't matter, the count does, and chasing when ahead costs real production. |
-| **[Hockey Analytics (in progress)](https://github.com/IanDenning/Hockey-Analytics)** | Smaller projects, including an Evan Bouchard player profile. |
+| **[NHL Draft-Year Prediction Model](https://github.com/IanDenning/nhl-draft-year-prediction-model)** | Is a point a point? Linear and logistic regression on 1,490 drafted skaters: draft-year scoring predicts NHL production for CHL and NCAA/NTDP prospects, but says much less in Europe and Tier 2 leagues. |
+| **[NHL Goalie Height Analysis](https://github.com/IanDenning/nhl-goalie-height-analysis)** | Do taller goalies stop more pucks? Regression and cross-validation on 675 goalie-seasons (2008–2024): height barely moves Goals Saved Above Expected. |
 
 **Tools:** R (tidyverse, ggplot2) · Python · statistical modeling · data visualization
 
