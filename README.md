@@ -1,6 +1,6 @@
 # Hi, I'm Ian
 
-Former junior hockey player, U.S. Army combat medic, and UT Austin graduate, now building a career in **hockey analytics and the business of the game**.
+Former junior hockey player, U.S. Army combat medic, and UT Austin graduate, now building a career in hockey analytics.
 
 In 2024 I cycled from Austin to Anchorage with Texas 4000. Somewhere between biking past Rogers Arena and ripping pucks at a rink in 100 Mile House, BC, it was undeniable: I didn't just miss hockey, I wanted back in. The fire never went out; it just needed different wood.
 
